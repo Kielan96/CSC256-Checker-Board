@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkers — Jumps + Kinging</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Checkers — Jumps and Kinging</h1>
+
+  <div class="wrap">
+    <div id="board" aria-label="checkers board"></div>
+
+    <div class="panel">
+      <div class="status" id="status">Red to move.</div>
+      <div class="buttons">
+        <button id="resetBtn">Reset</button>
+      </div>
+      <div class="legend">
+        <strong>Rules in this version:</strong><br>
+        • Red moves up. Black moves down.<br>
+        • Jump over opponents to capture. Multi‑jumps allowed.<br>
+        • King on the far side. Kings move both directions.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
